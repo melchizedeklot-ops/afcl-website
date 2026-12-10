@@ -8,164 +8,286 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
+const B = "text-[#0f3d2b]";
+
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="23 November 2026">
+    <LegalPage title="Privacy Policy" updated="10 December 2026">
       <p>
-        This Privacy Policy explains how {COMPANY_NAME} (&quot;AFCL&quot;,
-        &quot;we&quot;, &quot;us&quot;), a company registered in Nigeria with
-        its registered office at No. 3, First ECWA Church, Luwuna Kurama, Lere, Kaduna State, collects, uses and
-        protects your personal data when you use the AFCL website, web app
-        and mobile app (together, the &quot;Service&quot;). We handle personal
-        data in line with the Nigeria Data Protection Act 2023 (&quot;NDPA&quot;).
+        {COMPANY_NAME} (&quot;AFCL&quot;, &quot;we&quot;, &quot;us&quot;) is a
+        private company registered in Nigeria (RC 9258113). Our registered
+        address is No. 3, First ECWA Church, Luwuna Kurama, Lere, Kaduna State,
+        Nigeria.
+      </p>
+      <p>
+        We run an online farm-to-table marketplace and delivery service through
+        our Android app, our web app (app.afrifoodconnect.com) and our website
+        (www.afrifoodconnect.com), together the &quot;Service&quot;. Farmers and
+        food producers list produce, buyers order it, and registered drivers
+        deliver it.
+      </p>
+      <p>
+        This policy explains what personal data we collect, why we use it, who
+        we share it with, how long we keep it, and what rights you have. AFCL is
+        the data controller for the data described here. We follow the Nigeria
+        Data Protection Act 2023 (&quot;NDPA&quot;). By creating an account or
+        using AFCL you confirm that you have read this policy.
       </p>
 
-      <H2>1. Who is responsible for your data</H2>
-      <p>
-        AFCL is the data controller for the personal data described here. You
-        can contact us about your data at <Mail />.
-      </p>
-
-      <H2>2. What we collect</H2>
+      <H2>1. What data we collect</H2>
+      <p className={`font-semibold ${B}`}>All users</p>
       <UL>
         <li>
-          <strong className="text-[#0f3d2b]">Account details:</strong> your name,
-          email address, phone number, role (buyer, farmer/seller or driver)
-          and a password stored in hashed form.
+          Name, email address, phone number, address, profile photo and role
+          (buyer, farmer or driver).
+        </li>
+        <li>Your password, which we store in hashed form and cannot read.</li>
+        <li>
+          Messages you send in order chats, price negotiations and support
+          tickets, and the notifications we send you.
         </li>
         <li>
-          <strong className="text-[#0f3d2b]">Delivery details:</strong> delivery
-          and pickup addresses and the map location they correspond to. We
-          use your typed address to place the delivery pin. We use your
-          device&apos;s GPS only if you choose to share it.
-        </li>
-        <li>
-          <strong className="text-[#0f3d2b]">Driver location:</strong> if you are
-          a driver, the app shares your live location with AFCL and with the
-          buyer while you have an active delivery, including when the app is
-          in the background. A notification shows on your phone while this is
-          happening. Location sharing stops when you have no active delivery.
-        </li>
-        <li>
-          <strong className="text-[#0f3d2b]">Orders and payments:</strong> items
-          ordered, amounts, delivery status, payment status, wallet and cash
-          records. Card and bank details are entered with our payment
-          provider and are not stored by AFCL.
-        </li>
-        <li>
-          <strong className="text-[#0f3d2b]">Photos and documents:</strong>{" "}
-          product photos, profile photos and, for drivers, identity and
-          vehicle documents you upload for verification.
-        </li>
-        <li>
-          <strong className="text-[#0f3d2b]">Messages:</strong> messages sent
-          between buyers, sellers, drivers and AFCL support in the app.
-        </li>
-        <li>
-          <strong className="text-[#0f3d2b]">Device and usage data:</strong> a
-          push-notification token, device type, language, and basic technical
-          logs used to keep the Service secure and working.
+          Technical data: your phone&apos;s notification token, device type,
+          language, login times and IP address.
         </li>
       </UL>
-
-      <H2>3. How we use your data</H2>
+      <p className={`font-semibold ${B}`}>Buyers, farmers and sellers</p>
       <UL>
-        <li>To create and manage your account and verify who you are.</li>
         <li>
-          To process orders, parcels, payments, refunds and payouts, and to
-          show delivery progress on a map.
+          Delivery address, pickup location and product location, and the map
+          location they correspond to. We use your typed address to place the
+          delivery pin. We use your device&apos;s GPS only if you choose to
+          share it.
         </li>
         <li>
-          To send order updates, security messages and (if you allow them)
-          push notifications.
+          Order history, amounts, payment references, wallet balance, refunds
+          and payout requests.
         </li>
-        <li>
-          To review products and accounts for safety, prevent fraud and
-          enforce our Terms.
-        </li>
-        <li>To provide customer support and resolve disputes.</li>
-        <li>To meet legal, tax and regulatory obligations in Nigeria.</li>
+        <li>Product photos and videos, and reviews you write.</li>
       </UL>
-      <p>
-        Our legal bases are: performing our contract with you, your consent
-        (for example location sharing and notifications), our legitimate
-        interests in running a safe marketplace, and legal obligations.
-      </p>
-
-      <H2>4. Who we share data with</H2>
-      <p>We do not sell your personal data. We share it only as needed with:</p>
+      <p className={`font-semibold ${B}`}>Drivers</p>
+      <p>Before a driver can accept jobs we check who they are. We collect:</p>
       <UL>
         <li>
-          <strong className="text-[#0f3d2b]">Other users:</strong> a buyer sees a
-          driver&apos;s name, vehicle and live position for their delivery. A
-          driver and seller see the delivery address and contact number
-          needed to complete an order.
+          Government ID type and number (NIN), driver&apos;s licence number and
+          expiry date.
+        </li>
+        <li>A photo of your ID and licence, and a live selfie.</li>
+        <li>
+          Vehicle type, plate number, and ownership and insurance details.
         </li>
         <li>
-          <strong className="text-[#0f3d2b]">Service providers</strong> that work
-          for us, including Paystack (payments), Google (maps, geocoding and
-          routes), Cloudinary (image storage), Brevo (email), Expo and
-          Google Firebase (push notifications), MongoDB Atlas, Render and
-          Cloudflare (hosting and data storage), and Vercel (website
-          hosting).
-        </li>
-        <li>
-          <strong className="text-[#0f3d2b]">Authorities</strong> where the law
-          requires it or to protect people and property.
+          Your live location while you have an active delivery, including when
+          the app is in the background. The buyer sees it and so does AFCL. A
+          notification shows on your phone while this is happening, and
+          sharing stops when you have no active delivery. We also keep delivery
+          proof photos.
         </li>
       </UL>
       <p>
-        Some providers process data outside Nigeria. Where that happens we
-        take steps to make sure your data stays protected, as the NDPA
-        requires.
+        Your ID details and selfie are <strong>sensitive personal data</strong>.
+        We compare the selfie with your ID photo to confirm you are the ID
+        holder. We limit access to a few authorised staff.
       </p>
-
-      <H2>5. How long we keep it</H2>
+      <p className={`font-semibold ${B}`}>People who receive a parcel</p>
       <p>
-        We keep your data while your account is active. After you ask us to
-        delete your account we remove or anonymise your personal data, except
-        records we must keep for legal, tax, fraud-prevention or dispute
-        reasons, such as transaction records. Those are kept only for as long
-        as the law or those purposes require.
+        When a user sends a parcel, they give us the recipient&apos;s name,
+        phone number and address. If you are a recipient, we use these details
+        only to deliver that parcel.
+      </p>
+      <p className={`font-semibold ${B}`}>Payment card data</p>
+      <p>
+        Card and bank details are entered on our payment provider&apos;s page.
+        We do not see or store card numbers.
       </p>
 
-      <H2>6. Your rights</H2>
-      <p>Under the NDPA you can ask us to:</p>
+      <H2>2. Why we use your data and our legal basis</H2>
+      <p>
+        The NDPA lets us use personal data only where we have a lawful reason.
+        These are ours:
+      </p>
       <UL>
-        <li>give you a copy of the personal data we hold about you;</li>
-        <li>correct data that is wrong or incomplete;</li>
-        <li>delete your data (see our Delete account page);</li>
-        <li>restrict or object to certain uses of your data;</li>
-        <li>withdraw consent you gave, such as location sharing.</li>
+        <li>
+          <strong className={B}>Create and run your account</strong> (identity
+          and contact data). Basis: contract.
+        </li>
+        <li>
+          <strong className={B}>
+            Process orders, payments, refunds, wallet and payouts
+          </strong>{" "}
+          (order and payment data). Basis: contract, and legal obligation for
+          tax and accounting records.
+        </li>
+        <li>
+          <strong className={B}>Deliver orders and show live tracking</strong>{" "}
+          (addresses, driver location, delivery proof). Basis: contract, and
+          your consent for location sharing.
+        </li>
+        <li>
+          <strong className={B}>Check driver identity and licence</strong> (ID,
+          licence, selfie, vehicle details). Basis: your consent, and our
+          legitimate interest in keeping buyers and sellers safe.
+        </li>
+        <li>
+          <strong className={B}>
+            Send order updates, phone alerts and emails
+          </strong>{" "}
+          (contact data, notification token). Basis: contract and legitimate
+          interest. Push notifications are sent only if you allow them.
+        </li>
+        <li>
+          <strong className={B}>Give support and settle disputes</strong>{" "}
+          (messages, tickets, order records). Basis: contract and legitimate
+          interest.
+        </li>
+        <li>
+          <strong className={B}>
+            Keep the platform secure and investigate fraud or abuse
+          </strong>{" "}
+          (login times, IP address, audit logs). Basis: legitimate interest and
+          legal obligation.
+        </li>
       </UL>
       <p>
-        To use these rights, write to <Mail />. You can also complain to the
-        Nigeria Data Protection Commission.
+        Where we rely on your consent you can withdraw it at any time (see
+        section 7). Withdrawing does not affect what we did before. We do{" "}
+        <strong>not</strong> sell your personal data, show third-party
+        advertising, or profile you for marketing.
       </p>
 
-      <H2>7. Security</H2>
+      <H2>3. Who we share your data with</H2>
+      <p>We share data only as needed to run AFCL.</p>
+      <UL>
+        <li>
+          <strong className={B}>Other users:</strong> a buyer sees the
+          seller&apos;s name and pickup location, and the driver&apos;s name,
+          vehicle and live position during a delivery. A seller sees the
+          buyer&apos;s name and delivery details for their order. A driver sees
+          the pickup and delivery addresses and the contact number needed to
+          complete jobs they accept.
+        </li>
+        <li>
+          <strong className={B}>Service providers</strong> that process data
+          for us and may use it only to provide their service: MongoDB Atlas
+          (database hosting), Render (backend hosting), Cloudinary (photo, video
+          and document storage), Paystack (online payments), Brevo (email),
+          Expo and Google Firebase Cloud Messaging (phone alerts), Google Maps
+          (maps, routes and address search), and Cloudflare and Vercel (hosting
+          of our web app and website). We plan to add Dojah for automated checks
+          of driver NIN, licence and selfie, and will update this list before
+          we do.
+        </li>
+        <li>
+          <strong className={B}>Authorities</strong> where the law requires it,
+          or to protect people and property.
+        </li>
+        <li>
+          <strong className={B}>A new owner</strong> if AFCL is sold or merged,
+          who must follow this policy.
+        </li>
+      </UL>
+
+      <H2>4. Transfers outside Nigeria</H2>
       <p>
-        We protect data with encrypted connections, hashed passwords, access
-        controls and monitoring. No system is perfectly secure. If a breach
-        affects you, we will tell you and the regulator as the law requires.
+        Some providers store or process data on servers outside Nigeria,
+        including in India (where our database is hosted), the United States
+        and the European Union. We send data abroad only where the country
+        gives adequate protection, or we have safeguards such as the
+        provider&apos;s data processing terms, encryption and limited access.
+        Driver ID documents and selfies are the most sensitive and are kept in
+        restricted storage.
+      </p>
+
+      <H2>5. How long we keep your data</H2>
+      <UL>
+        <li>
+          <strong className={B}>Account data:</strong> while your account is
+          open, and for 12 months after you close it.
+        </li>
+        <li>
+          <strong className={B}>Order, payment and wallet records:</strong> 6
+          years, because tax and accounting rules require it.
+        </li>
+        <li>
+          <strong className={B}>Driver ID documents and selfies:</strong> while
+          the driver account is active, and deleted within 12 months after it
+          closes or is rejected, unless a dispute or the law requires us to keep
+          them longer.
+        </li>
+        <li>
+          <strong className={B}>Chats and support tickets:</strong> 24 months
+          after they end.
+        </li>
+        <li>
+          <strong className={B}>Security and audit logs:</strong> 24 months.
+        </li>
+      </UL>
+      <p>
+        When the time is up we delete the data or remove anything that
+        identifies you. You can ask us to delete your account on our Delete
+        account page.
+      </p>
+
+      <H2>6. How we protect your data</H2>
+      <p>
+        Passwords are stored hashed. Sessions use signed tokens. Traffic is
+        encrypted in transit. Staff see only the screens their department
+        needs, accounts lock after repeated wrong passwords, and every admin
+        action is recorded in an audit log. No system is completely secure. If
+        a breach puts your rights at risk, we will tell you and the Nigeria Data
+        Protection Commission (NDPC) within the time the law requires.
+      </p>
+
+      <H2>7. Your rights</H2>
+      <p>Under the NDPA you may:</p>
+      <UL>
+        <li>ask for a copy of the data we hold about you;</li>
+        <li>ask us to correct data that is wrong or incomplete;</li>
+        <li>ask us to delete your data, where we no longer need it;</li>
+        <li>object to, or ask us to restrict, how we use your data;</li>
+        <li>receive your data in a portable format;</li>
+        <li>withdraw your consent at any time, such as for location sharing;</li>
+        <li>
+          not be subject to a decision made only by automated means that
+          significantly affects you. We do not currently make such decisions.
+        </li>
+      </UL>
+      <p>
+        To use a right, email <Mail />. We may ask you to prove who you are, and
+        we will reply within 30 days. Some data we must keep by law, and we will
+        tell you if so.
       </p>
 
       <H2>8. Children</H2>
       <p>
-        The Service is for people aged 18 and over. We do not knowingly
-        collect data from children. If you think a child has given us
-        personal data, contact <Mail /> and we will delete it.
+        The Service is for people aged 18 and over. We do not knowingly collect
+        data from children. If you think a child has an account, contact <Mail />{" "}
+        and we will delete it.
       </p>
 
-      <H2>9. Changes to this policy</H2>
+      <H2>9. Complaints</H2>
       <p>
-        We may update this policy. We will post the new version here with a
-        new date and, for important changes, tell you in the app or by email.
+        If you are unhappy with how we handle your data, contact us first at{" "}
+        <Mail />. You also have the right to complain to the Nigeria Data
+        Protection Commission (NDPC) at ndpc.gov.ng.
       </p>
 
-      <H2>10. Contact</H2>
+      <H2>10. Changes to this policy</H2>
       <p>
-        {COMPANY_NAME}, No. 3, First ECWA Church, Luwuna Kurama, Lere, Kaduna State, Nigeria. Email: <Mail />.
+        We may update this policy. We will post the new version here with a new
+        date and, for important changes, tell you in the app or by email.
+      </p>
+
+      <H2>11. Contact us</H2>
+      <p>
+        <strong className={B}>Data Protection Officer:</strong> Melchizedek Lot
+        <br />
+        <strong className={B}>Company:</strong> {COMPANY_NAME}
+        <br />
+        <strong className={B}>Address:</strong> No. 3, First ECWA Church,
+        Luwuna Kurama, Lere, Kaduna State, Nigeria
+        <br />
+        <strong className={B}>Email:</strong> <Mail />
       </p>
     </LegalPage>
   );
