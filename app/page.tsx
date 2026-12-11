@@ -2,6 +2,7 @@ import Link from "next/link";
 import ContactForm from "./components/ContactForm";
 import HeroSlideshow from "./components/HeroSlideshow";
 import MotionBackdrop from "./components/MotionBackdrop";
+import NetworkBackdrop from "./components/NetworkBackdrop";
 import DemoVideoCard, { type DemoVideo } from "./components/DemoVideoCard";
 
 const AFCL_APP_URL = "https://app.afrifoodconnect.com";
@@ -510,8 +511,9 @@ export default function Home() {
       </section>
 
       {/* ================= WHY AFCL ================= */}
-      <section id="why-afcl" className="bg-[#0f3d2b] py-20 text-white sm:py-28">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+      <section id="why-afcl" className="relative overflow-hidden bg-[#0f3d2b] py-20 text-white sm:py-28">
+        <NetworkBackdrop />
+        <div className="relative z-10 mx-auto max-w-7xl px-5 lg:px-8">
           <div className="max-w-2xl">
             <Eyebrow light>Why AFCL</Eyebrow>
             <h2 className="mt-5 font-serif text-4xl leading-tight sm:text-5xl">
@@ -521,7 +523,7 @@ export default function Home() {
 
           <div className="mt-14 grid gap-px overflow-hidden rounded-3xl bg-white/15 sm:grid-cols-2">
             {WHY.map((w) => (
-              <div key={w.title} className="bg-[#0f3d2b] p-8 sm:p-10">
+              <div key={w.title} className="bg-[#0f3d2b]/80 p-8 backdrop-blur-[2px] sm:p-10">
                 <h3 className="font-serif text-2xl">{w.title}</h3>
                 <p className="mt-4 leading-7 text-white/70">{w.text}</p>
               </div>
