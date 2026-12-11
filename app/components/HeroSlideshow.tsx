@@ -137,17 +137,17 @@ export default function HeroSlideshow() {
         }
       `}</style>
 
-      {/* gold offset frame behind the pictures */}
+      {/* soft gold glow behind the pictures */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 translate-x-3 translate-y-3 rounded-3xl border-2 border-[#d9bd7a]/70"
+        className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br from-[#d9bd7a]/45 via-[#d9bd7a]/10 to-transparent blur-2xl"
       />
 
       <div aria-hidden="true" className="absolute inset-0 rounded-3xl shadow-2xl" />
 
       <div
         className="relative isolate aspect-[4/3] overflow-hidden rounded-3xl bg-[#e9efe3]"
-        style={{ clipPath: "inset(0 round 24px)", WebkitClipPath: "inset(0 round 24px)" }}
+        style={{ WebkitMaskImage: "-webkit-radial-gradient(white, black)", transform: "translateZ(0)" }}
       >
         {SLIDES.map((s, i) => {
           const active = i === index;
