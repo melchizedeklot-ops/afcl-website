@@ -143,7 +143,12 @@ export default function HeroSlideshow() {
         className="absolute inset-0 translate-x-3 translate-y-3 rounded-3xl border-2 border-[#d9bd7a]/70"
       />
 
-      <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#e4ddcc] bg-[#e9efe3] shadow-2xl">
+      <div aria-hidden="true" className="absolute inset-0 rounded-3xl shadow-2xl" />
+
+      <div
+        className="relative isolate aspect-[4/3] overflow-hidden rounded-3xl bg-[#e9efe3]"
+        style={{ clipPath: "inset(0 round 24px)", WebkitClipPath: "inset(0 round 24px)" }}
+      >
         {SLIDES.map((s, i) => {
           const active = i === index;
           return (
@@ -162,13 +167,19 @@ export default function HeroSlideshow() {
                 objectPosition: s.position,
                 transformOrigin: s.origin,
                 opacity: active ? 1 : 0,
-                transform: active ? "scale(1.1)" : "scale(1)",
+                transform: active ? "scale(1.07)" : "scale(1)",
                 transition: "opacity 1200ms ease, transform 7000ms linear",
                 zIndex: active ? 1 : 0,
               }}
             />
           );
         })}
+
+        {/* clean edge drawn on top, so zoomed pictures never spill over the border */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-30 rounded-3xl ring-1 ring-inset ring-[#e4ddcc]"
+        />
 
         {/* soft shade so the words always read */}
         <div
