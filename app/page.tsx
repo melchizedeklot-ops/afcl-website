@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ContactForm from "./components/ContactForm";
 import HeroSlideshow from "./components/HeroSlideshow";
+import MotionBackdrop from "./components/MotionBackdrop";
 
 const AFCL_APP_URL = "https://app.afrifoodconnect.com";
 const FACEBOOK_URL = "https://www.facebook.com/share/1Fx2MPAZ5o/";
@@ -398,8 +399,9 @@ export default function Home() {
       </section>
 
       {/* ================= APP SCREENS ================= */}
-      <section id="app" className="bg-[#eef4ee] py-20 sm:py-28">
-        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+      <section id="app" className="relative overflow-hidden bg-[#eef4ee] py-20 sm:py-28">
+        <MotionBackdrop />
+        <div className="relative z-10 mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mx-auto max-w-2xl text-center">
             <Eyebrow>The app</Eyebrow>
             <h2 className="mt-5 font-serif text-4xl leading-tight text-[#0f3d2b] sm:text-5xl">
