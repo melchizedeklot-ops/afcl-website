@@ -63,24 +63,32 @@ const NAV = [
    The "See it in action" block only appears once at least one video is listed. */
 const DEMO_VIDEOS: DemoVideo[] = [
   {
-    title: "How to register as a driver",
-    text: "Sign up, upload your documents and get approved to deliver.",
-    facebookUrl: "https://www.facebook.com/share/v/1J62KYh5DC/",
+    title: "How to register as a buyer, farmer or seller",
+    text: "Create your account in a few minutes.",
+    facebookUrl: "https://www.facebook.com/reel/2298257211010358",
+    embed: true,
+    vertical: true,
   },
   {
-    title: "How to register as a farmer or seller",
-    text: "Create your shop account in a few minutes.",
-    facebookUrl: "https://www.facebook.com/share/r/1Q1JBZYQFz/",
+    title: "How to register as a driver",
+    text: "Sign up, add your documents and get approved to deliver.",
+    facebookUrl: "https://www.facebook.com/reel/2567528553673616",
+    embed: true,
+    vertical: true,
   },
   {
     title: "How to add a product",
     text: "List your produce with photos and a price.",
-    facebookUrl: "https://www.facebook.com/share/v/1CgQ6DuMRb/",
+    facebookUrl: "https://www.facebook.com/reel/1642245994356178",
+    embed: true,
+    vertical: true,
   },
   {
     title: "How to change the language",
     text: "Use the app in the language you are most comfortable with.",
-    facebookUrl: "https://www.facebook.com/share/v/1AQauqM8Cf/",
+    facebookUrl: "https://www.facebook.com/reel/1798182868097792",
+    embed: true,
+    vertical: true,
   },
 ];
 
@@ -491,7 +499,7 @@ export default function Home() {
           {DEMO_VIDEOS.length > 0 ? (
             <div className="mt-20">
               <h3 className="font-serif text-3xl text-[#0f3d2b]">See it in action</h3>
-              <div className="mt-8 grid gap-8 sm:grid-cols-2">
+              <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
                 {DEMO_VIDEOS.map((v) => (
                   <DemoVideoCard key={v.title} v={v} />
                 ))}
