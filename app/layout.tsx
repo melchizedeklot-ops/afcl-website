@@ -50,7 +50,7 @@ const jsonLd = {
   name: "AFCL - Afri Food Connect & Logistics",
   legalName: "AFRI-FOOD CONNECT AND LOGISTICS LTD",
   url: SITE_URL,
-  logo: `${SITE_URL}/AFCL-logo.svg`,
+  logo: `${SITE_URL}/AFCL-logo.png`,
   email: "info@afrifoodconnect.com",
   sameAs: ["https://www.facebook.com/share/1Fx2MPAZ5o/"],
   areaServed: "NG",

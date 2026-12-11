@@ -19,7 +19,7 @@ export function LegalPage({
         <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-5">
           <Link href="/" className="flex items-center">
             <img
-              src="/AFCL-logo.svg"
+              src="/AFCL-logo.png"
               alt="AFCL - Afri Food Connect & Logistics"
               className="h-16 w-auto object-contain"
             />

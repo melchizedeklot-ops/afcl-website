@@ -185,7 +185,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
           <a href="#" className="flex items-center" aria-label="AFCL home">
             <img
-              src="/AFCL-logo.svg"
+              src="/AFCL-logo.png"
               alt="AFCL - Afri Food Connect & Logistics"
               className="h-16 w-auto object-contain"
             />
@@ -652,7 +652,7 @@ export default function Home() {
           <div className="grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
             <div>
               <img
-                src="/AFCL-logo.svg"
+                src="/AFCL-logo.png"
                 alt="AFCL - Afri Food Connect & Logistics"
                 className="h-20 w-auto object-contain"
               />
