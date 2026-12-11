@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ContactForm from "./components/ContactForm";
+import HeroSlideshow from "./components/HeroSlideshow";
 
 const AFCL_APP_URL = "https://app.afrifoodconnect.com";
 const FACEBOOK_URL = "https://www.facebook.com/share/1Fx2MPAZ5o/";
@@ -279,20 +280,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="relative">
-            <div className="overflow-hidden rounded-3xl border border-[#e4ddcc] bg-white shadow-2xl">
-              <img
-                src="/images/hero.jpg"
-                alt="A smiling farmer holding a crate of fresh tomatoes, peppers and greens"
-                className="aspect-[4/3] w-full object-cover object-top"
-                width={1600}
-                height={941}
-              />
-            </div>
-            <div className="absolute -bottom-5 left-6 rounded-2xl bg-[#0f3d2b] px-5 py-3 text-sm font-medium text-white shadow-xl">
-              <span className="text-[#d9bd7a]">Now opening</span> in Kaduna
-            </div>
-          </div>
+          <HeroSlideshow />
         </div>
       </section>
 
