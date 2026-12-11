@@ -173,7 +173,9 @@ export default function PrivacyPage() {
           and document storage), Paystack (online payments), Brevo (email),
           Expo and Google Firebase Cloud Messaging (phone alerts), Google Maps
           (maps, routes and address search), and Cloudflare and Vercel (hosting
-          of our web app and website). We plan to add Dojah for automated checks
+          of our web app and website). Our demo videos are hosted on Facebook
+          (Meta). Facebook&apos;s player loads only if you press play, and then
+          Meta may collect data under its own policy. We plan to add Dojah for automated checks
           of driver NIN, licence and selfie, and will update this list before
           we do.
         </li>
